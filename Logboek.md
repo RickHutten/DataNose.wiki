@@ -7,3 +7,4 @@ Wanneer de gebruiker zijn/haar studentnummer invult wordt nu de XML file gedownl
 Verder nog meer veranderingen in de MaterialDesign library.
 
 ## Donderdag 8 januari
+Een begin gemaakt aan DataDownloadManager, een class die het doenloaden van de xml files moet regelen. 
