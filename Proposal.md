@@ -26,3 +26,6 @@ Deze app bestaat uit ruwweg zeven onderdelen. Die zijn als volgt:
 
 ##Schets
 ![Schets](https://github.com/RickHutten/DataNose/blob/master/sketch_datanose.png)
+
+##Screenshot
+![](https://github.com/RickHutten/DataNose/blob/master/device-2015-01-09-115922.png)
