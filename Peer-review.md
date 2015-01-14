@@ -15,4 +15,4 @@
 
 ### Structure
 - Decomposition: Hier en daar wel te lange functies
-- Modularization: Yes
+- Modularization: Code opgebouw uit logische functies
