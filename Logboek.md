@@ -1,10 +1,22 @@
 ### Dinsdag 6 januari
-<img src="https://github.com/RickHutten/DataNose/blob/master/device-2015-01-09-115922.png" align="right" width="200" /> MaterialDesign library geimporteerd (was niet zo makkelijk) en een basic layout gemaakt voor LoginActivity.
-In de MaterialDesign library een aantal elementen aangepast omdat de library niet perfect was.
+<img src="https://github.com/RickHutten/DataNose/blob/master/device-2015-01-09-115922.png" align="right" width="200" /> MaterialDesign library geïmporteerd (was niet zo makkelijk) en een basic layout gemaakt voor LoginActivity.
+In de MaterialDesign library een aantal elementen aangepast omdat de library niet goed genoeg was: canvas drawings moeten herschrijven (van de loading animatie). 
 
 ### Woensdag 7 januari
 Wanneer de gebruiker zijn/haar studentnummer invult wordt nu de XML file gedownload en opgeslagen in het geheugen.
 Verder nog meer veranderingen in de MaterialDesign library.
 
 ### Donderdag 8 januari
-Een begin gemaakt aan DataDownloadManager, een class die het doenloaden van de xml files moet regelen. 
+Een begin gemaakt aan DataDownloadManager, een class die het downloaden van de xml files moet regelen. 
+
+### Dinsdag 13 januari
+Goed nieuws, ik hoef geen xml files meer te downloaden! Er is nu de mogelijkheid om de iCalendar file te downloaden (Met veel dank aan Gerrit Oomens!). Programma aangepast om de .ics file te downloaden, kleine reorganisatie gehouden.
+
+### Vrijdag 16 januari
+Niet elke dag denk ik er aan om in het logboek te schrijven, daarom hier een samenvatting van de week. Er is een ViewPager aangemaakt om de agenda weer te geven. Elke pagina staat voor een dag, er zijn 365 pagina's. De gebruiker wordt naar de pagina van de actuele dag gestuurd. Er is een parser geschreven die de iCalendar file uitleest en de informatie opslaat in een lijst. Vanuit elke pagina uit de ViewPager worden de actuele items uit de lijst gehaald zodat elke pagina zijn eigen informatie heeft. Loguit knop gemaakt om terug te gaan naar het inlogscherm. 
+
+### Maandag 19 januari
+<img src="https://github.com/RickHutten/DataNose/blob/master/device-2015-01-21-000836.png" align="right" width="200" /> Nu de informatie correct aanwezig is op de juiste pagina in de ViewPager werd er een interface gemaakt voor de agenda. Vandaag werd er de 'achtergrond' van de kalender gemaakt, de agenda zonder de daadwerkelijke evenementen er in. Als de app wordt opgestart en er is al een gebruiker ingelogd gaat de app direct naar het kalender overzicht. Hiermee skip je dus het inlogscherm.
+
+### Dinsdag 20 januari
+De evenementen worden nu weergegeven in het schema. Nou nou, de app ziet er weer eens gelikt uit. Evenementen worden dynamisch gevormd zodat ze elkaar niet overlappen in het schema. Code hiervan is een beetje een rommeltje maar anders gaat het ook niet. Kleine dingen voor verbeteringen voor de weergave in speciale gevallen kunnen nog toegepast worden, maar zijn niet van groot belang.
