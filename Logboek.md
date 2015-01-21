@@ -34,3 +34,8 @@ Nu de informatie correct aanwezig is op de juiste pagina in de ViewPager werd er
 Lief logboek,
 
 Vandaag een custom view gemaakt die de basis moet vormen voor hoe de evenementen in de agenda er uit komen te zien. De evenementen worden nu allemaal weergegeven in het schema. Nou nou, de app ziet er weer eens gelikt uit. Evenementen worden dynamisch gevormd zodat ze elkaar niet overlappen in het schema. Code hiervan is een beetje een rommeltje maar anders gaat het ook niet. Kleine verbeteringen voor de weergave in speciale gevallen kunnen nog toegepast worden, maar zijn niet van groot belang.
+
+### Woensdag 21 januari
+Lief logboek,
+
+Vandaag een knop toegevoegd die je brengt naar de dag van vandaag. In het plaatje staat het nummer van vandaag (bijv. vandaag '21') dit getal wordt automatisch toegevoegd (ik heb geen 31 plaatjes gemaakt). Daarnaast een datum picker toegevoegd waarmee je naar een dag kan springen, deze komt uit een aparte library.
