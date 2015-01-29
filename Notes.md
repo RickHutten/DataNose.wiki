@@ -36,11 +36,11 @@ Lief logboek,
 Vandaag een custom view gemaakt die de basis moet vormen voor hoe de evenementen in de agenda er uit komen te zien. De evenementen worden nu allemaal weergegeven in het schema. Nou nou, de app ziet er weer eens gelikt uit. Evenementen worden dynamisch gevormd zodat ze elkaar niet overlappen in het schema. Code hiervan is een beetje een rommeltje maar anders gaat het ook niet. Kleine verbeteringen voor de weergave in speciale gevallen kunnen nog toegepast worden, maar zijn niet van groot belang.
 
 ### Woensdag 21 januari
-<img src="https://github.com/RickHutten/DataNose/tree/master/Doc/device-2015-01-21-201856.png" align="right" width="200" /> Lief logboek,
+<img src="https://github.com/RickHutten/DataNose/blob/master/Doc/device-2015-01-21-201856.png" align="right" width="200" /> Lief logboek,
 
 Vandaag het plaatje van de knop die je naar de dag van vandaag brengt dynamisch aangepast. In het plaatje staat het nummer van vandaag (bijv. vandaag '21') dit getal wordt automatisch toegevoegd (ik heb geen 31 plaatjes gemaakt). Daarnaast een datum picker toegevoegd waarmee je naar een dag kan springen, deze komt uit een aparte library.
 
-<img src="https://github.com/RickHutten/DataNose/tree/master/Doc/device-2015-01-28-014130.png" align="left" width="200" />
+<img src="https://github.com/RickHutten/DataNose/blob/master/Doc/device-2015-01-28-014130.png" align="left" width="200" />
 ### Donderdag 22 januari
 Lief logboek,
 
@@ -49,7 +49,7 @@ Vandaag een DetailEventActivity toegevoegd. Als er op een event wordt geklikt sc
 Het DetailEventActivity is een doorzichtige activity waardoor het niet lijkt alsof de gebruiker naar een ander scherm gaat maar alsof het event transformeert naar de andere view.
 
 
-### Woensdag 28 januari <img src="https://github.com/RickHutten/DataNose/tree/master/Doc/device-2015-01-29-134157.png" align="right" width="200" /> 
+### Woensdag 28 januari <img src="https://github.com/RickHutten/DataNose/blob/master/Doc/device-2015-01-29-134157.png" align="right" width="200" /> 
 Lief logboek,
 
 Daar ben ik weer! Vandaag een layout gemaakt voor het settings scherm. De activity merkt als de gebruiker de settings veranderd (en evt. weer terug naar de eerdere settings) en vraagt daarbij de user of hij/zij de settings wil opslaan. Deze functionaliteit werkt alleen nog niet helemaal 100%, als je aangeeft dat je NIET wil synchroniseren dan moet het eigenlijk onmogelijk worden om de andere settings te veranderen. Dat is nu niet het geval, maar dat moet nog gemaakt worden. Verder doet de app nog helemaal niets op de achtergrond; er is vind nog 0,0 synchronisatie plaats.
