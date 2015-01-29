@@ -1,5 +1,5 @@
 ### Dinsdag 6 januari
-<img src="https://github.com/RickHutten/DataNose/blob/master/device-2015-01-09-115922.png" align="right" width="200" /> Lief logboek,
+<img src="https://github.com/RickHutten/DataNose/tree/master/Doc/device-2015-01-09-115922.png" align="right" width="200" /> Lief logboek,
 
 Vandaag de MaterialDesign library geïmporteerd (was niet zo makkelijk) en een basic layout gemaakt voor LoginActivity.
 In de MaterialDesign library een aantal elementen aangepast omdat de library niet goed genoeg was: canvas drawings moeten herschrijven (van de loading animatie). 
@@ -26,7 +26,7 @@ Lief logboek,
 Niet elke dag denk ik er aan om in het logboek te schrijven, daarom hier een samenvatting van de week. Er is een ViewPager aangemaakt om de agenda weer te geven. Elke pagina staat voor een dag, er zijn 365 pagina's. De gebruiker wordt naar de pagina van de actuele dag gestuurd. Er is een parser geschreven die de iCalendar file uitleest en de informatie opslaat in een lijst. Vanuit elke pagina uit de ViewPager worden de actuele items uit de lijst gehaald zodat elke pagina zijn eigen informatie heeft. Loguit knop gemaakt om terug te gaan naar het inlogscherm. 
 
 ### Maandag 19 januari
-<img src="https://github.com/RickHutten/DataNose/blob/master/device-2015-01-21-000836.png" align="right" width="200" /> Lief logboek,
+<img src="https://github.com/RickHutten/DataNose/tree/master/Doc/device-2015-01-21-000836.png" align="right" width="200" /> Lief logboek,
 
 Nu de informatie correct aanwezig is op de juiste pagina in de ViewPager werd er een interface gemaakt voor de agenda. Vandaag werd er de 'achtergrond' van de kalender gemaakt, de agenda zonder de daadwerkelijke evenementen er in. Als de app wordt opgestart en er is al een gebruiker ingelogd gaat de app direct naar het kalender overzicht. Hiermee skip je dus het inlogscherm.
 
@@ -36,11 +36,11 @@ Lief logboek,
 Vandaag een custom view gemaakt die de basis moet vormen voor hoe de evenementen in de agenda er uit komen te zien. De evenementen worden nu allemaal weergegeven in het schema. Nou nou, de app ziet er weer eens gelikt uit. Evenementen worden dynamisch gevormd zodat ze elkaar niet overlappen in het schema. Code hiervan is een beetje een rommeltje maar anders gaat het ook niet. Kleine verbeteringen voor de weergave in speciale gevallen kunnen nog toegepast worden, maar zijn niet van groot belang.
 
 ### Woensdag 21 januari
-<img src="https://github.com/RickHutten/DataNose/blob/master/device-2015-01-21-201856.png" align="right" width="200" /> Lief logboek,
+<img src="https://github.com/RickHutten/DataNose/tree/master/Doc/device-2015-01-21-201856.png" align="right" width="200" /> Lief logboek,
 
 Vandaag het plaatje van de knop die je naar de dag van vandaag brengt dynamisch aangepast. In het plaatje staat het nummer van vandaag (bijv. vandaag '21') dit getal wordt automatisch toegevoegd (ik heb geen 31 plaatjes gemaakt). Daarnaast een datum picker toegevoegd waarmee je naar een dag kan springen, deze komt uit een aparte library.
 
-<img src="https://github.com/RickHutten/DataNose/blob/master/device-2015-01-28-014130.png" align="left" width="200" />
+<img src="https://github.com/RickHutten/DataNose/tree/master/Doc/device-2015-01-28-014130.png" align="left" width="200" />
 ### Donderdag 22 januari
 Lief logboek,
 
@@ -49,7 +49,7 @@ Vandaag een DetailEventActivity toegevoegd. Als er op een event wordt geklikt sc
 Het DetailEventActivity is een doorzichtige activity waardoor het niet lijkt alsof de gebruiker naar een ander scherm gaat maar alsof het event transformeert naar de andere view.
 
 
-### Woensdag 28 januari <img src="https://github.com/RickHutten/DataNose/blob/master/device-2015-01-28-014211.png" align="right" width="200" /> 
+### Woensdag 28 januari <img src="https://github.com/RickHutten/DataNose/tree/master/Doc/device-2015-01-28-014211.png" align="right" width="200" /> 
 Lief logboek,
 
 Daar ben ik weer! Vandaag een layout gemaakt voor het settings scherm. De activity merkt als de gebruiker de settings veranderd (en evt. weer terug naar de eerdere settings) en vraagt daarbij de user of hij/zij de settings wil opslaan. Deze functionaliteit werkt alleen nog niet helemaal 100%, als je aangeeft dat je NIET wil synchroniseren dan moet het eigenlijk onmogelijk worden om de andere settings te veranderen. Dat is nu niet het geval, maar dat moet nog gemaakt worden. Verder doet de app nog helemaal niets op de achtergrond; er is vind nog 0,0 synchronisatie plaats.
