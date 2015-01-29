@@ -58,6 +58,6 @@ Daar ben ik weer! Vandaag een layout gemaakt voor het settings scherm. De activi
 
 Lief logboek,
 
-Alweer de laatste dag. Gisteren avond tot diep diep in de nacht doorgewerkt aan de synchronisatie met de agenda. Dit overdag helemaal afgewerkt. De documentatie is bagger en de uitwerking niet geheel ontwikkelaars-vriendelijk. Maar gelukkig is alles gelukt. De notificaties die de gebruiker moest ontvangen voordat een les begint heb ik moeten laten vallen wegens tijdgebrek. Wel wordt er een notificatie weergegeven als de app aan het synchroniseren is. Dit moest omdat alleen dan het proces door kan blijven draaien terwijl de app is afgesloten. 
+Alweer de laatste dag. Gisterenavond tot diep diep in de nacht doorgewerkt aan de synchronisatie met de agenda. Dit overdag helemaal afgewerkt. De documentatie is bagger en de uitwerking niet geheel ontwikkelaars-vriendelijk. Maar gelukkig is alles gelukt. De notificaties die de gebruiker moest ontvangen voordat een les begint heb ik moeten laten vallen wegens tijdgebrek. Wel wordt er een notificatie weergegeven als de app aan het synchroniseren is. Dit moest omdat alleen dan het proces door kan blijven draaien terwijl de app is afgesloten. 
 
 Over het algemeen tevreden met het resultaat. Ga nog wel doorwerken aan de app, wil nog graag de notificaties maken en er zijn altijd nog wel kleine verbeteringen te vinden. Nadat ik dat heb geregeld zet ik heb in de Google Play store en hoop ik dat mijn app vaker gebruikt gaat worden dan de app die er al in staat. :)
