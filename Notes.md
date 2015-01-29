@@ -53,3 +53,11 @@ Het DetailEventActivity is een doorzichtige activity waardoor het niet lijkt als
 Lief logboek,
 
 Daar ben ik weer! Vandaag een layout gemaakt voor het settings scherm. De activity merkt als de gebruiker de settings veranderd (en evt. weer terug naar de eerdere settings) en vraagt daarbij de user of hij/zij de settings wil opslaan. Deze functionaliteit werkt alleen nog niet helemaal 100%, als je aangeeft dat je NIET wil synchroniseren dan moet het eigenlijk onmogelijk worden om de andere settings te veranderen. Dat is nu niet het geval, maar dat moet nog gemaakt worden. Verder doet de app nog helemaal niets op de achtergrond; er is vind nog 0,0 synchronisatie plaats.
+
+### Donderdag 29 januari
+
+Lief logboek,
+
+Alweer de laatste dag. Gisteren avond tot diep diep in de nacht doorgewerkt aan de synchronisatie met de agenda. Dit overdag helemaal afgewerkt. De documentatie is bagger en de uitwerking niet geheel ontwikkelaars-vriendelijk. Maar gelukkig is alles gelukt. De notificaties die de gebruiker moest ontvangen voordat een les begint heb ik moeten laten vallen wegens tijdgebrek. Wel wordt er een notificatie weergegeven als de app aan het synchroniseren is. Dit moest omdat alleen dan het proces door kan blijven draaien terwijl de app is afgesloten. 
+
+Over het algemeen tevreden met het resultaat. Ga nog wel doorwerken aan de app, wil nog graag de notificaties maken en er zijn altijd nog wel kleine verbeteringen te vinden. Nadat ik dat heb geregeld zet ik heb in de Google Play store en hoop ik dat mijn app vaker gebruikt gaat worden dan de app die er al in staat. :)
